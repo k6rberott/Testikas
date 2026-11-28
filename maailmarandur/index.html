@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maailmarändur – Maa ja kaardid</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="maa.js" defer></script>
+  <script src="joonised.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#algus"><span aria-hidden="true">✦</span> Maailmarändur</a>
+    <button id="sound" type="button" aria-pressed="true">♪ Heli sees</button>
+  </header>
+  <div class="shell">
+    <nav id="nav" aria-label="Õpikeskkonna osad">
+      <a href="#algus">⌂ <span>Algus</span></a>
+      <a href="#opi">▤ <span>Õpi</span></a>
+      <a href="#seiklus">⚑ <span>Seiklus</span></a>
+      <a href="#gloobus">◉ <span>Gloobus</span></a>
+      <a href="#labor">◇ <span>Kaardilabor</span></a>
+      <a href="#too">✓ <span>Kontrolltöö</span></a>
+      <a href="#korda">↻ <span>Kordamine</span></a>
+    </nav>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <footer>Maailmarändur <span>4. klass · Loodusõpetus</span><span id="storage-note" role="status"></span></footer>
+</body>
+</html>
